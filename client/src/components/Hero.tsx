@@ -45,10 +45,10 @@ export default function Hero() {
 
         {/* Center Pill - Navigation Links */}
         <div className="hidden md:flex items-center gap-1 bg-neutral-900/90 backdrop-blur rounded-full px-3 py-2">
-          {["services", "maintenance", "about", "contact"].map((item) => (
+          {["cabins", "services", "why us", "contact"].map((item) => (
             <a
               key={item}
-              href={`#${item}`}
+              href={`#${item.replace(/\s+/g, '-')}`}
               className="text-neutral-300 hover:text-white transition-colors text-sm px-5 py-2 rounded-full"
             >
               {item}
@@ -58,41 +58,62 @@ export default function Hero() {
 
         {/* Right Button */}
         <button className="bg-white text-black text-sm font-normal rounded-full px-6 py-3 hover:bg-neutral-200 transition-colors">
-          get started
+          get quote
         </button>
       </nav>
 
       {/* Foreground Content Wrapper */}
-      <div className="relative h-full w-full">
+      <div className="relative h-full w-full flex flex-col justify-center">
+        {/* Eyebrow */}
+        <div className="absolute top-[20%] left-6 md:left-10 flex items-center gap-2">
+          <span className="w-2 h-2 bg-white rounded-full animate-pulse" />
+          <span className="text-white/70 text-sm">Premium Vertical Mobility Solutions</span>
+        </div>
+
         {/* Staggered Typography */}
-        <h1 className="absolute left-4 md:left-10 top-[18%] text-white font-medium text-[14vw] md:text-[13vw] tracking-[-0.04em] leading-[0.95]">
-          elevate
+        <h1 className="absolute left-4 md:left-10 top-[28%] text-white font-medium text-[14vw] md:text-[13vw] tracking-[-0.04em] leading-[0.95]">
+          elevating
         </h1>
 
-        <h1 className="absolute right-4 md:right-10 top-[38%] text-white font-medium text-[14vw] md:text-[13vw] tracking-[-0.04em] leading-[0.95]">
-          your
+        <h1 className="absolute right-4 md:right-10 top-[45%] text-white font-medium text-[14vw] md:text-[13vw] tracking-[-0.04em] leading-[0.95]">
+          modern
         </h1>
 
-        <h1 className="absolute left-[18%] md:left-[28%] top-[58%] text-white font-medium text-[14vw] md:text-[13vw] tracking-[-0.04em] leading-[0.95]">
-          building
+        <h1 className="absolute left-[15%] md:left-[25%] top-[62%] text-white font-medium text-[14vw] md:text-[13vw] tracking-[-0.04em] leading-[0.95]">
+          infrastructure
         </h1>
 
         {/* Description Paragraph */}
-        <p className="absolute left-6 md:left-10 top-[46%] max-w-[240px] text-[15px] leading-snug text-white/90">
-          providing seamless vertical mobility with utmost safety, empowering
-          your infrastructure.
+        <p className="absolute left-6 md:left-10 top-[52%] max-w-[280px] text-[15px] leading-snug text-white/90">
+          Industrial and commercial lift systems engineered for a new era of precision and design.
         </p>
+
+        {/* CTA Buttons */}
+        <div className="absolute left-6 md:left-10 top-[68%] flex gap-4">
+          <a
+            href="#collection"
+            className="bg-white text-black px-6 py-3 rounded-full text-sm font-medium hover:bg-neutral-200 transition-colors"
+          >
+            explore collection
+          </a>
+          <a
+            href="#contact"
+            className="border border-white/40 text-white px-6 py-3 rounded-full text-sm font-medium hover:border-white transition-colors"
+          >
+            request a quote
+          </a>
+        </div>
 
         {/* Floating Stat Blocks */}
         {/* Top-Right Stat */}
-        <div className="absolute right-6 md:right-24 top-[14%] flex items-center gap-4">
+        <div className="absolute right-6 md:right-24 top-[18%] flex items-center gap-4">
           <div className="hidden md:block h-px w-24 bg-white/40 rotate-[20deg]" />
           <div className="text-right">
             <div className="text-4xl md:text-5xl font-medium tracking-tight text-white">
-              +500
+              200+
             </div>
             <div className="text-xs md:text-sm text-white/70 mt-1">
-              installations
+              projects completed
             </div>
           </div>
         </div>
@@ -101,10 +122,10 @@ export default function Hero() {
         <div className="absolute left-6 md:left-20 bottom-20 md:bottom-24 flex items-center gap-4">
           <div className="text-right md:text-left">
             <div className="text-4xl md:text-5xl font-medium tracking-tight text-white">
-              24/7
+              15+
             </div>
             <div className="text-xs md:text-sm text-white/70 mt-1">
-              emergency support
+              years experience
             </div>
           </div>
           <div className="hidden md:block h-px w-24 bg-white/40 rotate-[-20deg]" />
@@ -114,10 +135,10 @@ export default function Hero() {
         <div className="absolute right-6 md:right-20 bottom-16 md:bottom-20 flex items-center gap-4 flex-row-reverse">
           <div className="text-left">
             <div className="text-4xl md:text-5xl font-medium tracking-tight text-white">
-              100%
+              98%
             </div>
             <div className="text-xs md:text-sm text-white/70 mt-1 text-right">
-              safety record
+              client satisfaction
             </div>
           </div>
           <div className="hidden md:block h-px w-24 bg-white/40 rotate-[-20deg]" />
